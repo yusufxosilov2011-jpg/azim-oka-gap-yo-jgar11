@@ -1,0 +1,70 @@
+.one{
+    border-radius: 10px ;
+     border-color: aqua;    
+    text-align: center;
+     border:2px solid red;
+      font-size: large;
+      background-color: aqua;
+      height: 50px;
+      font-size: 11px;
+}
+.ooo{ color: aqua;}
+
+
+
+
+
+
+
+.thre{
+    color: red;
+}
+.five{
+    background-color: yellow; text-align: center;
+}
+.sampi{
+    background-color: yellow;
+    text-align: center;
+}
+.azim{
+    margin: auto; text-align: center;
+}
+.ble{
+    background-color: aquamarine;
+    height: 30px;
+     width: 100px;
+     border: 2px solid aquamarine;
+}
+.bibi{
+    background-color: yellow;
+    text-align: center;
+}
+.bibib{
+
+}
+table, td {
+    height: 40px;
+    width: 550px;
+    margin: auto;
+    border-collapse: collapse;
+    border: solid black;
+    text-align: center;
+}
+.red{background-color: brown;
+
+}
+.bubu{background-color:rebeccapurple;
+
+}
+.uu{
+background-color: aqua;
+}
+.ui{
+background-color: blue;
+}
+.ii{
+background-color:burlywood;
+}
+.iil{
+background-color: blanchedalmond;
+}
